@@ -1291,7 +1291,7 @@ void PCSpriteToJag(const uint8_t *lumpData, int32_t lumpSize, uint8_t *jagHeader
 
 	bool addAColumn = false;
 	uint16_t headerWidth = header->width;
-	if (header->width & 1)
+	if (false)//header->width & 1)
 	{
 		addAColumn = true;
 		headerWidth++;
