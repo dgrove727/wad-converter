@@ -1204,7 +1204,7 @@ static void MyFunTest()
 	extraSpace = 0;
 	printf("---------------------Page 9:\n");
 	startMarker = (WADEntry*)Listable::GetLast(importedEntries);
-	extraSpace += InsertPCLevelFromWAD(va("%s\\Levels\\MAP05a.wad", basePath), importedEntries, 0, false);
+	extraSpace += InsertPCLevelFromWAD(va("%s\\Levels\\MAP05a.wad", basePath), importedEntries, LOADFLAGS_SECTORS, false);
 	extraSpace += InsertPCLevelFromWAD(va("%s\\Levels\\MAP06a.wad", basePath), importedEntries, 255, true);
 	printf("*********************Space used: %0.2fkb\n", CalculatePageSize(startMarker, (WADEntry*)Listable::GetLast(startMarker)) / 1024.0f);
 	AddEmptyEntry(importedEntries);

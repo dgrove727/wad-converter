@@ -679,6 +679,9 @@ bool WADMap::SectorsAreIdentical(sector_t *src, sector_t *cmp)
 
 		if (line->special == 160) // Water bobbing)
 			return false;
+
+		if (line->special == 251)
+			return false;
 	}
 
 	for (int i = 0; i < numlinedefs; i++)
@@ -690,6 +693,9 @@ bool WADMap::SectorsAreIdentical(sector_t *src, sector_t *cmp)
 			continue;
 
 		if (line->special == 160) // Water bobbing)
+			return false;
+
+		if (line->special == 251)
 			return false;
 	}
 
